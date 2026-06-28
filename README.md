@@ -211,8 +211,7 @@ If you use PBF-OP in your research, please cite:
 
 ```bibtex
 @article{pbfop2025,
-  title   = {Personalized Federated Learning for Precision Behavioral Health:
-             Predictive Treatment Outcome Modeling in Multi-Institution ABA Therapy},
+  title   = {PBF-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy},
   author  = {Ali Atateemh Allami},
   journal = {[Under Review]},
   year    = {2026}
