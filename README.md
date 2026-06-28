@@ -213,9 +213,9 @@ If you use PBF-OP in your research, please cite:
 @article{pbfop2025,
   title   = {Personalized Federated Learning for Precision Behavioral Health:
              Predictive Treatment Outcome Modeling in Multi-Institution ABA Therapy},
-  author  = {[Authors withheld for double-blind review]},
+  author  = {Ali Atateemh Allami},
   journal = {[Under Review]},
-  year    = {2025}
+  year    = {2026}
 }
 ```
 
