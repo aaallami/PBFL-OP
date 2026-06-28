@@ -222,6 +222,10 @@ If you use PBF-OP in your research, please cite:
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
-
-The paper manuscript (`paper/`) is © the authors and is provided for academic reference only.
+**This software is proprietary and owned by [YOUR COMPANY NAME]. It is NOT open source.**
+ 
+Academic and non-commercial research use is permitted free of charge under the terms of the [PBF-OP Software License](LICENSE). Any commercial use requires a separate written license agreement.
+ 
+See [LICENSE](LICENSE) for full terms.
+ 
+> ⚠️ This software is a research prototype. It is not FDA-cleared and must not be used for clinical decision-making without independent validation and regulatory authorization.
