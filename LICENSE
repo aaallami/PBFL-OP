@@ -1,21 +1,121 @@
-MIT License
+PBF-OP SOFTWARE LICENSE
+Copyright (c) 2025 [YOUR COMPANY NAME]. All Rights Reserved.
 
-Copyright (c) 2025 [Authors withheld for double-blind review]
+DEFINITIONS
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+"Software" means the PBF-OP (Personalized Behavioral Federated Learning
+for Outcome Prediction) source code, simulation scripts, documentation,
+figures, manuscript, and all associated files in this repository.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+"Owner" means [YOUR COMPANY NAME], a company incorporated in the United
+States of America.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+"Academic Use" means use by an individual affiliated with an accredited
+academic institution or non-profit research organization, solely for
+non-commercial educational or research purposes, with results published
+in peer-reviewed venues under standard academic attribution norms.
+
+"Commercial Use" means any use of the Software intended to produce
+revenue, competitive advantage, or commercial benefit, including but not
+limited to: deployment in a commercial product or service, use in a
+clinical or therapeutic setting operated for profit, internal business
+operations, or incorporation into proprietary systems.
+
+GRANT OF RIGHTS
+
+1. ACADEMIC USE — FREE OF CHARGE
+   Subject to the terms of this License, the Owner grants you a limited,
+   non-exclusive, non-transferable, royalty-free license to:
+   (a) use, copy, and run the Software for Academic Use only;
+   (b) modify the Software for Academic Use and publish those modifications
+       in peer-reviewed venues, provided you cite the original Software
+       and this repository;
+   (c) distribute unmodified copies of the Software to other individuals
+       qualifying for Academic Use under this same License.
+
+2. COMMERCIAL USE — REQUIRES WRITTEN AGREEMENT
+   Any Commercial Use of the Software, in whole or in part, requires
+   prior written authorization from the Owner. To obtain a commercial
+   license, contact: [CONTACT EMAIL]
+
+RESTRICTIONS
+
+You may NOT, without the Owner's prior written consent:
+   (a) use the Software or any derivative for any Commercial Use;
+   (b) sublicense, sell, rent, lease, or transfer the Software or any
+       rights in it to any third party for commercial purposes;
+   (c) remove or alter any copyright, trademark, or proprietary notices
+       in the Software;
+   (d) use the Owner's name, logo, or trademarks to endorse or promote
+       products derived from this Software;
+   (e) use the Software in any clinical deployment or therapeutic product
+       without both a commercial license and any required regulatory
+       clearances.
+
+OWNERSHIP AND INTELLECTUAL PROPERTY
+
+All title, ownership rights, and intellectual property rights in and to
+the Software remain exclusively with the Owner. This License does not
+convey any ownership interest or patent rights. The Owner expressly
+reserves the right to pursue patent protection for the methods and
+systems described in the Software.
+
+ATTRIBUTION REQUIREMENT
+
+Any Academic Use of the Software must include, in any resulting
+publication, presentation, or derivative work:
+   (a) citation of the associated paper:
+       [PAPER CITATION — to be updated upon publication]
+   (b) the statement: "PBF-OP is proprietary software © [YOUR COMPANY NAME].
+       Used under academic research license."
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. THE OWNER DOES NOT
+WARRANT THAT THE SOFTWARE IS ERROR-FREE OR SUITABLE FOR CLINICAL USE.
+THE SOFTWARE IS A RESEARCH PROTOTYPE AND HAS NOT BEEN CLEARED OR APPROVED
+BY THE U.S. FOOD AND DRUG ADMINISTRATION (FDA) OR ANY OTHER REGULATORY BODY.
+
+LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE SERVICES; LOSS OF USE, DATA, OR PROFITS;
+OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT, ARISING IN ANY WAY OUT
+OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+CLINICAL DISCLAIMER
+
+This Software generates predictive models for research simulation purposes
+only. It is not a medical device, clinical decision support tool, or
+substitute for professional clinical judgment. No outputs of this Software
+should be used to make treatment decisions for individual patients without
+independent clinical validation and appropriate regulatory authorization.
+
+GOVERNING LAW
+
+This License shall be governed by and construed in accordance with the
+laws of the State of [YOUR STATE], United States of America, without
+regard to its conflict of law provisions.
+
+TERMINATION
+
+This License terminates automatically if you fail to comply with any of
+its terms. Upon termination, you must destroy all copies of the Software
+in your possession.
+
+ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between you and the Owner
+with respect to the Software and supersedes all prior or contemporaneous
+communications and proposals.
+
+───────────────────────────────────────────────────────────────
+For licensing inquiries:   [CONTACT EMAIL]
+Owner:                     [YOUR COMPANY NAME]
+Year:                      2025
+───────────────────────────────────────────────────────────────
