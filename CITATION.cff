@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use PBF-OP in your research, please cite it as below."
+type: software
+title: "PBF-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy"
+abstract: >
+  PBF-OP is a Personalized Federated Learning framework for predicting
+  ABA therapy outcomes — specifically differentiating skill acquisition
+  trajectories under Discrete Trial Training (DTT) and Natural Environment
+  Training (NET) — across heterogeneous multi-institution clinical networks,
+  without centralizing Protected Health Information. The system integrates
+  MAML-based bi-level optimization with Rényi Differential Privacy guarantees.
+authors:
+  - name: "[Authors withheld for double-blind review]"
+version: "1.0.0"
+date-released: "2025-01-01"
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/pbf-op"
+keywords:
+  - federated learning
+  - personalized federated learning
+  - applied behavior analysis
+  - ABA therapy
+  - differential privacy
+  - Rényi differential privacy
+  - meta-learning
+  - MAML
+  - autism spectrum disorder
+  - precision medicine
+  - behavioral health
+  - non-IID
+  - clinical AI
+preferred-citation:
+  type: article
+  title: >
+    Personalized Federated Learning for Precision Behavioral Health:
+    Predictive Treatment Outcome Modeling in Multi-Institution ABA Therapy
+  authors:
+    - name: "[Authors withheld for double-blind review]"
+  journal: "[Under Review]"
+  year: 2025
