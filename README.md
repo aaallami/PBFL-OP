@@ -181,8 +181,10 @@ For questions about the code or the paper, or for licensing, email Ali Ataeemh A
 
 ## License
 
-**This software is proprietary and owned by Ali Ataeemh Allami. It is NOT open source.**
+**This software is proprietary and owned by Ali Ataeemh Allami and KDcare. It is NOT open source.**
 
 Academic and non-commercial research use is free under the terms in [LICENSE](LICENSE). Commercial use needs a separate written license agreement; contact ali_ataeemh@uomisan.edu.iq.
+
+**Disclosure.** KDcare ABA Services is the company of co-author Faisal Alsaedi and plans to use the software commercially. This relationship is declared in the paper's Conflict of Interest statement.
 
 > ⚠️ This is a research prototype. It is not FDA-cleared, and you should not use it for clinical decisions without independent validation and regulatory approval.
