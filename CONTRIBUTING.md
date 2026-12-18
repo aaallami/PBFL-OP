@@ -1,4 +1,4 @@
-# Contributing to PBF-OP
+# Contributing to PBFL-OP
 
 Thank you for your interest in contributing. This project is a research
 codebase accompanying a peer-reviewed paper submission. Contributions
@@ -20,9 +20,9 @@ Open a GitHub issue with:
 
 If you find a result that does not match the paper:
 
-1. Run `python src/pbfop_simulation.py` with `SEED = 42`
-2. Check `docs/audit_report.md` for the expected value and generating formula
-3. Open an issue with the discrepancy and your environment details
+1. Run `python run_all.py --seeds 42 --skip-sweep --skip-sanity`
+2. Compare with `results/tables_output.txt`
+3. Open an issue with the discrepancy and your environment details (Python, torch and numpy versions, CPU count)
 
 ### Extensions
 
@@ -67,6 +67,6 @@ processes real client data must:
 
 1. Fork the repository and create a branch from `main`
 2. Make your changes with clear, well-documented commits
-3. Run `python src/pbfop_simulation.py` and confirm results are unchanged
+3. Run `python run_all.py --seeds 42` and confirm results are unchanged
    (or document what changed and why)
 4. Open a pull request with a clear description of the change

@@ -13,8 +13,9 @@ from common import RESULTS_DIR, SITE_NAMES
 from make_tables import ORDER, load_runs
 
 FIG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures")
-LABELS = {"Centralized": "Centralized", "Local_Only": "Local Only",
-          "FedAvg": "FedAvg", "FedProx": "FedProx", "pFedMe": "pFedMe",
+LABELS = {"Untrained": "Untrained init", "Constant": "Constant mean", "FedAvg_eta1": "FedAvg ($\\eta_s$=1)",
+          "FedProx_eta1": "FedProx ($\\eta_s$=1)", "Centralized": "Centralized", "Local_Only": "Local Only",
+          "FedAvg": "FedAvg ($\\eta_s$=0.01)", "FedProx": "FedProx ($\\eta_s$=0.01)", "pFedMe": "pFedMe",
           "Per_FedAvg": "Per-FedAvg", "FedAvg_piDTT": "FedAvg+$\\pi_{DTT}$",
           "PBFL_OP_NoPriv": "PBFL-OP (No Priv)", "PBFL_OP": "PBFL-OP"}
 
@@ -26,8 +27,8 @@ def fig_mse(runs, seed=42):
     names = [n for n in ORDER if seed in runs.get(n, {})]
     x = np.arange(len(SITE_NAMES) + 1)
     w = 0.8 / len(names)
-    fig, ax = plt.subplots(figsize=(10, 4))
-    cmap = plt.get_cmap("tab10")
+    fig, ax = plt.subplots(figsize=(11, 4.4))
+    cmap = plt.get_cmap("tab20")
     for i, n in enumerate(names):
         r = runs[n][seed]
         vals = [r["per_mse"][s] for s in SITE_NAMES] + [r["agg_mse"]]
@@ -37,7 +38,7 @@ def fig_mse(runs, seed=42):
     ax.set_xticks(x)
     ax.set_xticklabels([f"Site {s}" for s in SITE_NAMES] + ["Aggregate"])
     ax.set_ylabel("MSE (programs$^2$/month$^2$)")
-    ax.legend(ncol=3, fontsize=8, frameon=False)
+    ax.legend(ncol=4, fontsize=7.5, frameon=False)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG_DIR, "fig2_mse_bar.png"), dpi=300)
     plt.close(fig)

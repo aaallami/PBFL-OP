@@ -2,6 +2,7 @@
 
 import copy
 import json
+import math
 import os
 import warnings
 
@@ -198,15 +199,20 @@ def site_delta(global_model, local_model):
     return {n: g[n] - l[n] for n in g}
 
 
-def server_update(global_model, weighted_deltas):
-    """w <- w - eta_server * sum_i n_i * delta_i / sum_i n_i."""
+def server_update(global_model, weighted_deltas, eta=None):
+    """w <- w - eta_server * sum_i n_i * delta_i / sum_i n_i.
+
+    ``eta`` defaults to ETA_SRV (0.01, the value used for every method in the
+    main tables). Passing eta=1.0 gives the standard FedAvg server step.
+    """
+    eta_srv = ETA_SRV if eta is None else eta
     with torch.no_grad():
         sd = global_model.state_dict()
         for name in sd:
             if not sd[name].is_floating_point():
                 continue
             agg = sum(d[name].float() * w for d, w in weighted_deltas) / TOTAL_W
-            sd[name] -= ETA_SRV * agg
+            sd[name] -= eta_srv * agg
         global_model.load_state_dict(sd)
 
 
@@ -269,6 +275,46 @@ def quantile_clip(norms):
 
 def epsilon_rdp(sigma, rounds=R, q_s=Q_S, alpha=ALPHA_RDP, delta=DELTA):
     return rounds * q_s ** 2 * alpha / (2 * sigma ** 2) + np.log(1.0 / delta) / (alpha - 1)
+
+
+def _log_comb(n, k):
+    return math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
+
+
+def sgm_rdp(q, sigma, alpha):
+    """Exact RDP of order ``alpha`` (integer >= 2) of one Poisson-subsampled
+    Gaussian step with sampling rate ``q`` and noise multiplier ``sigma``
+    (Mironov, Talwar and Zhang, 2019, integer-order formula)."""
+    terms = [_log_comb(alpha, k) + (alpha - k) * math.log(1.0 - q) + k * math.log(q)
+             + (k * k - k) / (2.0 * sigma ** 2) for k in range(alpha + 1)]
+    m = max(terms)
+    return (m + math.log(sum(math.exp(t - m) for t in terms))) / (alpha - 1)
+
+
+def epsilon_sgm_exact(sigma, steps=R, q_s=Q_S, delta=DELTA, max_alpha=256):
+    """(epsilon, best alpha) for ``steps`` compositions of the subsampled Gaussian
+    step. Assumes record-level adjacency, per-record clipping and one
+    subsampled-Gaussian application per step. Tighter than epsilon_rdp(), which
+    uses the closed-form q^2 * alpha / (2 sigma^2) approximation."""
+    best = (float("inf"), None)
+    for a in range(2, max_alpha + 1):
+        e = steps * sgm_rdp(q_s, sigma, a) + math.log(1.0 / delta) / (a - 1)
+        if e < best[0]:
+            best = (e, a)
+    return best
+
+
+def epsilon_site_level(sigma, rounds=R, delta=DELTA):
+    """(epsilon, best alpha) when the unit of protection is a whole site: the
+    clipped site update has sensitivity C, every site takes part in every round,
+    and there is no subsampling amplification (plain Gaussian mechanism)."""
+    best = (float("inf"), None)
+    for a10 in range(11, 4000):
+        a = a10 / 10.0
+        e = rounds * a / (2.0 * sigma ** 2) + math.log(1.0 / delta) / (a - 1)
+        if e < best[0]:
+            best = (e, a)
+    return best
 
 
 def sigma_for_eps(eps, rounds=R, q_s=Q_S, alpha=ALPHA_TIGHT, delta=DELTA):

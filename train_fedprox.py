@@ -10,7 +10,7 @@ from common import (ETA_LOC, GRAD_CLIP, K_INNER, MU, Q_S, R, SITE_NAMES,
                     server_update, site_delta)
 
 
-def train(seed=42):
+def train(seed=42, server_lr=None):
     sites_train, sites_test = load_cohort()
     rng = seed_all(seed)
     gm = PBFLOPNET()
@@ -32,7 +32,7 @@ def train(seed=42):
                 torch.nn.utils.clip_grad_norm_(lm.parameters(), GRAD_CLIP)
                 opt.step()
             deltas.append((site_delta(gm, lm), WEIGHTS[i]))
-        server_update(gm, deltas)
+        server_update(gm, deltas, eta=server_lr)
     return evaluate({s: gm for s in SITE_NAMES}, sites_test)
 
 
