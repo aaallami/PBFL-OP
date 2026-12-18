@@ -165,7 +165,7 @@ If you use this code, please cite:
 ```bibtex
 @article{allami2026pbflop,
   title   = {PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy},
-  author  = {Allami, Ali Ataeemh and Mnati, Mustafa N. and Al-Khaleefa, Ahmed Salih and Alsaedi, Faisal and Abdulla, Shahab},
+  author  = {Allami, Ali Ataeemh and Mnati, Mustafa N. and Alseelawi, Nawar and Alsaedi, Faisal and Abdulla, Shahab},
   journal = {Under review},
   year    = {2026}
 }
