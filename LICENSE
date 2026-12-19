@@ -1,4 +1,4 @@
-PBFL-OP NON-COMMERCIAL SOFTWARE LICENSE
+PBFL-OP NON-COMMERCIAL CODE LICENSE
 Version 1.0
 
 Copyright (c) 2026 Ali Ataeemh Allami and KDcare.
@@ -7,7 +7,7 @@ All rights reserved, except as expressly granted below.
 
 1. DEFINITIONS
 
-"Software" means the PBFL-OP (Personalized Behavioral Federated Learning
+"Code" means the PBFL-OP (Personalized Behavioral Federated Learning
 for Outcome Prediction) source code, scripts, documentation, figures, saved
 results, and all other files in this repository, in whole or in part.
 
@@ -16,7 +16,7 @@ results, and all other files in this repository, in whole or in part.
 "You" means any individual or organization exercising rights under this
 License.
 
-"Modified Version" means any work that is derived from the Software or that
+"Modified Version" means any work that is derived from the Code or that
 contains a modified portion of it.
 
 "Non-Commercial Purpose" means a purpose that is not primarily intended for
@@ -27,19 +27,19 @@ scientific research carried out by individuals, universities, or non-profit
 research organizations; reproducing or verifying published results; and
 publishing the results of such work.
 
-"Commercial Use" means any use of the Software or a Modified Version that is
+"Commercial Use" means any use of the Code or a Modified Version that is
 primarily intended for or directed toward commercial advantage or monetary
 compensation. Commercial Use includes, without limitation:
-   (a) incorporating the Software or a Modified Version into a product or
+   (a) incorporating the Code or a Modified Version into a product or
        service that is sold, licensed, or otherwise offered for a fee or
        other consideration, including hosted or software-as-a-service
        offerings;
-   (b) using the Software or a Modified Version in the operations of a
+   (b) using the Code or a Modified Version in the operations of a
        for-profit organization, or in a clinical, therapeutic, or consulting
        setting that is operated for profit;
-   (c) selling, renting, leasing, or charging for the Software, a Modified
+   (c) selling, renting, leasing, or charging for the Code, a Modified
        Version, or access to either; and
-   (d) using the Software or a Modified Version to provide models,
+   (d) using the Code or a Modified Version to provide models,
        predictions, or analyses to third parties for a fee.
 
 
@@ -47,19 +47,19 @@ compensation. Commercial Use includes, without limitation:
 
 Subject to the terms of this License, the Licensors grant You a worldwide,
 royalty-free, non-exclusive, non-transferable license to use, copy, modify,
-merge, publish, and distribute the Software and Modified Versions, in each
+merge, publish, and distribute the Code and Modified Versions, in each
 case for Non-Commercial Purposes only.
 
 
 3. CONDITIONS
 
 (a) Attribution. You must keep the copyright notice, this License text, and
-    the disclaimers in Section 6 with every copy of the Software and every
-    Modified Version that You distribute. If You modify the Software, You
+    the disclaimers in Section 6 with every copy of the Code and every
+    Modified Version that You distribute. If You modify the Code, You
     must state that You changed it and describe the changes.
 
 (b) Citation. Any publication, thesis, report, presentation, or other work
-    that uses the Software or a Modified Version, or that reports results
+    that uses the Code or a Modified Version, or that reports results
     obtained with either, must cite the associated paper:
 
       Ali Ataeemh Allami, Mustafa N. Mnati, Nawar Alseelawi, Faisal Alsaedi,
@@ -70,7 +70,7 @@ case for Non-Commercial Purposes only.
     The file CITATION.cff in the repository gives the current citation
     details.
 
-(c) Same terms for redistribution. When You distribute the Software or a
+(c) Same terms for redistribution. When You distribute the Code or a
     Modified Version, You must do so under this License. Each recipient
     automatically receives a license from the Licensors on the terms of this
     License. You may not impose additional restrictions on the rights that
@@ -83,35 +83,35 @@ case for Non-Commercial Purposes only.
 
 4. COMMERCIAL USE REQUIRES WRITTEN PERMISSION
 
-You may not make Commercial Use of the Software or of any Modified Version
+You may not make Commercial Use of the Code or of any Modified Version
 without prior written permission from the Licensors. To request permission,
 contact: ali_ataeemh@uomisan.edu.iq
 
 Nothing in this License limits the right of the Licensors to use, license,
-or distribute the Software themselves under other terms, including
+or distribute the Code themselves under other terms, including
 commercial terms.
 
 
 5. THIRD-PARTY MATERIAL
 
 This License covers only the material written by the Licensors. Third-party
-libraries and datasets that the Software uses remain under their own
+libraries and datasets that the Code uses remain under their own
 licenses and terms.
 
 
 6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE LICENSORS DO NOT
-WARRANT THAT THE SOFTWARE IS ERROR-FREE.
+WARRANT THAT THE CODE IS ERROR-FREE.
 
 IN NO EVENT SHALL THE LICENSORS OR THE AUTHORS BE LIABLE FOR ANY CLAIM,
 DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
-OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
-USE OF OR OTHER DEALINGS IN THE SOFTWARE.
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE CODE OR THE
+USE OF OR OTHER DEALINGS IN THE CODE.
 
-The Software is a research prototype. It is not a medical device or a
+The Code is a research prototype. It is not a medical device or a
 clinical decision support tool, and it has not been validated for clinical
 use.
 
@@ -121,7 +121,7 @@ use.
 This License terminates automatically if You breach any of its terms. Your
 rights are reinstated if You cure the breach within 30 days after You
 become aware of it. Termination of Your rights does not terminate the
-licenses of other recipients who received the Software from You under this
+licenses of other recipients who received the Code from You under this
 License.
 
 
@@ -130,4 +130,4 @@ License.
 If any provision of this License is held unenforceable, the remaining
 provisions stay in effect. A failure to enforce a provision is not a waiver
 of it. This License is the complete statement of the terms on which the
-Licensors make the Software available to You as a licensee.
+Licensors make the Code available to You as a licensee.

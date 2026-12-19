@@ -181,13 +181,13 @@ For questions about the code or the paper, or for licensing, email Ali Ataeemh A
 
 ## License
 
-PBFL-OP is released under the PBFL-OP Non-Commercial Software License, version 1.0. The full text is in [LICENSE](LICENSE). In short:
+PBFL-OP is released under the PBFL-OP Non-Commercial Code License, version 1.0. The full text is in [LICENSE](LICENSE). In short:
 
 - Anyone may use, copy, modify, and distribute the code for non-commercial, academic, and educational purposes, free of charge.
 - You must keep the copyright notice and the license text, state any changes you make, and cite the paper "PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy" (see [CITATION.cff](CITATION.cff)).
 - Copies and modified versions must be redistributed under the same license.
 - Commercial use, monetization, and deployment in commercial products or services need prior written permission from the authors. Contact ali_ataeemh@uomisan.edu.iq.
-- The software is provided "as is", without warranty and without liability.
+- The code is provided "as is", without warranty and without liability.
 
 Because commercial use is restricted, this is a source-available license and not an OSI-approved open-source license.
 
