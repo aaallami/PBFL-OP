@@ -1,7 +1,7 @@
 # PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy
 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-non--commercial-blue.svg)](LICENSE)
 [![Paper](https://img.shields.io/badge/paper-under%20review-red.svg)](#citation)
 
 ---
@@ -181,9 +181,15 @@ For questions about the code or the paper, or for licensing, email Ali Ataeemh A
 
 ## License
 
-**This software is proprietary and owned by Ali Ataeemh Allami and KDcare. It is NOT open source.**
+PBFL-OP is released under the PBFL-OP Non-Commercial Software License, version 1.0. The full text is in [LICENSE](LICENSE). In short:
 
-Academic and non-commercial research use is free under the terms in [LICENSE](LICENSE). Commercial use needs a separate written license agreement; contact ali_ataeemh@uomisan.edu.iq.
+- Anyone may use, copy, modify, and distribute the code for non-commercial, academic, and educational purposes, free of charge.
+- You must keep the copyright notice and the license text, state any changes you make, and cite the paper "PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy" (see [CITATION.cff](CITATION.cff)).
+- Copies and modified versions must be redistributed under the same license.
+- Commercial use, monetization, and deployment in commercial products or services need prior written permission from the authors. Contact ali_ataeemh@uomisan.edu.iq.
+- The software is provided "as is", without warranty and without liability.
+
+Because commercial use is restricted, this is a source-available license and not an OSI-approved open-source license.
 
 **Disclosure.** KDcare ABA Services is the company of co-author Faisal Alsaedi and plans to use the software commercially. This relationship is declared in the paper's Conflict of Interest statement.
 

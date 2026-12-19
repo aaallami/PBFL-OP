@@ -1,121 +1,133 @@
-PBF-OP SOFTWARE LICENSE
-Copyright (c) 2026 Ali Ataeemh Allami & KDcare. All Rights Reserved.
+PBFL-OP NON-COMMERCIAL SOFTWARE LICENSE
+Version 1.0
 
-DEFINITIONS
+Copyright (c) 2026 Ali Ataeemh Allami and KDcare.
+All rights reserved, except as expressly granted below.
 
-"Software" means the PBF-OP (Personalized Behavioral Federated Learning
-for Outcome Prediction) source code, simulation scripts, documentation,
-figures, manuscript, and all associated files in this repository.
 
-"Owner" means Ali Ataeemh Allami & KDcare, a company incorporated in the United
-States of America.
+1. DEFINITIONS
 
-"Academic Use" means use by an individual affiliated with an accredited
-academic institution or non-profit research organization, solely for
-non-commercial educational or research purposes, with results published
-in peer-reviewed venues under standard academic attribution norms.
+"Software" means the PBFL-OP (Personalized Behavioral Federated Learning
+for Outcome Prediction) source code, scripts, documentation, figures, saved
+results, and all other files in this repository, in whole or in part.
 
-"Commercial Use" means any use of the Software intended to produce
-revenue, competitive advantage, or commercial benefit, including but not
-limited to: deployment in a commercial product or service, use in a
-clinical or therapeutic setting operated for profit, internal business
-operations, or incorporation into proprietary systems.
+"Licensors" means the copyright holders named above.
 
-GRANT OF RIGHTS
+"You" means any individual or organization exercising rights under this
+License.
 
-1. ACADEMIC USE — FREE OF CHARGE
-   Subject to the terms of this License, the Owner grants you a limited,
-   non-exclusive, non-transferable, royalty-free license to:
-   (a) use, copy, and run the Software for Academic Use only;
-   (b) modify the Software for Academic Use and publish those modifications
-       in peer-reviewed venues, provided you cite the original Software
-       and this repository;
-   (c) distribute unmodified copies of the Software to other individuals
-       qualifying for Academic Use under this same License.
+"Modified Version" means any work that is derived from the Software or that
+contains a modified portion of it.
 
-2. COMMERCIAL USE — REQUIRES WRITTEN AGREEMENT
-   Any Commercial Use of the Software, in whole or in part, requires
-   prior written authorization from the Owner. To obtain a commercial
-   license, contact: ali_ataeemh@uomisan.edu.iq
+"Non-Commercial Purpose" means a purpose that is not primarily intended for
+or directed toward commercial advantage or monetary compensation. The
+following are Non-Commercial Purposes, whether or not they are funded by
+public grants: personal study; teaching and coursework; academic and
+scientific research carried out by individuals, universities, or non-profit
+research organizations; reproducing or verifying published results; and
+publishing the results of such work.
 
-RESTRICTIONS
+"Commercial Use" means any use of the Software or a Modified Version that is
+primarily intended for or directed toward commercial advantage or monetary
+compensation. Commercial Use includes, without limitation:
+   (a) incorporating the Software or a Modified Version into a product or
+       service that is sold, licensed, or otherwise offered for a fee or
+       other consideration, including hosted or software-as-a-service
+       offerings;
+   (b) using the Software or a Modified Version in the operations of a
+       for-profit organization, or in a clinical, therapeutic, or consulting
+       setting that is operated for profit;
+   (c) selling, renting, leasing, or charging for the Software, a Modified
+       Version, or access to either; and
+   (d) using the Software or a Modified Version to provide models,
+       predictions, or analyses to third parties for a fee.
 
-You may NOT, without the Owner's prior written consent:
-   (a) use the Software or any derivative for any Commercial Use;
-   (b) sublicense, sell, rent, lease, or transfer the Software or any
-       rights in it to any third party for commercial purposes;
-   (c) remove or alter any copyright, trademark, or proprietary notices
-       in the Software;
-   (d) use the Owner's name, logo, or trademarks to endorse or promote
-       products derived from this Software;
-   (e) use the Software in any clinical deployment or therapeutic product
-       without both a commercial license and any required regulatory
-       clearances.
 
-OWNERSHIP AND INTELLECTUAL PROPERTY
+2. GRANT OF LICENSE
 
-All title, ownership rights, and intellectual property rights in and to
-the Software remain exclusively with the Owner. This License does not
-convey any ownership interest or patent rights. The Owner expressly
-reserves the right to pursue patent protection for the methods and
-systems described in the Software.
+Subject to the terms of this License, the Licensors grant You a worldwide,
+royalty-free, non-exclusive, non-transferable license to use, copy, modify,
+merge, publish, and distribute the Software and Modified Versions, in each
+case for Non-Commercial Purposes only.
 
-ATTRIBUTION REQUIREMENT
 
-Any Academic Use of the Software must include, in any resulting
-publication, presentation, or derivative work:
-   (a) citation of the associated paper:
-       [PAPER CITATION — to be updated upon publication]
-   (b) the statement: "PBF-OP is proprietary software © Ali Ataeemh Allami.
-       Used under academic research license."
+3. CONDITIONS
 
-NO WARRANTY
+(a) Attribution. You must keep the copyright notice, this License text, and
+    the disclaimers in Section 6 with every copy of the Software and every
+    Modified Version that You distribute. If You modify the Software, You
+    must state that You changed it and describe the changes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. THE OWNER DOES NOT
-WARRANT THAT THE SOFTWARE IS ERROR-FREE OR SUITABLE FOR CLINICAL USE.
-THE SOFTWARE IS A RESEARCH PROTOTYPE AND HAS NOT BEEN CLEARED OR APPROVED
-BY THE U.S. FOOD AND DRUG ADMINISTRATION (FDA) OR ANY OTHER REGULATORY BODY.
+(b) Citation. Any publication, thesis, report, presentation, or other work
+    that uses the Software or a Modified Version, or that reports results
+    obtained with either, must cite the associated paper:
 
-LIMITATION OF LIABILITY
+      Ali Ataeemh Allami, Mustafa N. Mnati, Nawar Alseelawi, Faisal Alsaedi,
+      and Shahab Abdulla. "PBFL-OP: Personalized Behavioral Federated
+      Learning for Outcome Prediction in ABA Therapy."
 
-IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
-TO, PROCUREMENT OF SUBSTITUTE SERVICES; LOSS OF USE, DATA, OR PROFITS;
-OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
-WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT, ARISING IN ANY WAY OUT
-OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGE.
+    and must refer to the repository https://github.com/aaallami/PBFL-OP.
+    The file CITATION.cff in the repository gives the current citation
+    details.
 
-CLINICAL DISCLAIMER
+(c) Same terms for redistribution. When You distribute the Software or a
+    Modified Version, You must do so under this License. Each recipient
+    automatically receives a license from the Licensors on the terms of this
+    License. You may not impose additional restrictions on the rights that
+    this License grants to recipients.
 
-This Software generates predictive models for research simulation purposes
-only. It is not a medical device, clinical decision support tool, or
-substitute for professional clinical judgment. No outputs of this Software
-should be used to make treatment decisions for individual patients without
-independent clinical validation and appropriate regulatory authorization.
+(d) No endorsement. You may not use the names of the Licensors or the
+    authors of the associated paper to state or imply that they endorse You
+    or Your work, without their prior written permission.
 
-GOVERNING LAW
 
-This License shall be governed by and construed in accordance with the
-laws of the State of [YOUR STATE], United States of America, without
-regard to its conflict of law provisions.
+4. COMMERCIAL USE REQUIRES WRITTEN PERMISSION
 
-TERMINATION
+You may not make Commercial Use of the Software or of any Modified Version
+without prior written permission from the Licensors. To request permission,
+contact: ali_ataeemh@uomisan.edu.iq
 
-This License terminates automatically if you fail to comply with any of
-its terms. Upon termination, you must destroy all copies of the Software
-in your possession.
+Nothing in this License limits the right of the Licensors to use, license,
+or distribute the Software themselves under other terms, including
+commercial terms.
 
-ENTIRE AGREEMENT
 
-This License constitutes the entire agreement between you and the Owner
-with respect to the Software and supersedes all prior or contemporaneous
-communications and proposals.
+5. THIRD-PARTY MATERIAL
 
-───────────────────────────────────────────────────────────────
-For licensing inquiries:   ali_ataeemh@uomisan.edu.iq
-Owner:                     Ali Ataeemh Allami & KDcare
-Year:                      2026
-───────────────────────────────────────────────────────────────
+This License covers only the material written by the Licensors. Third-party
+libraries and datasets that the Software uses remain under their own
+licenses and terms.
+
+
+6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE LICENSORS DO NOT
+WARRANT THAT THE SOFTWARE IS ERROR-FREE.
+
+IN NO EVENT SHALL THE LICENSORS OR THE AUTHORS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OF OR OTHER DEALINGS IN THE SOFTWARE.
+
+The Software is a research prototype. It is not a medical device or a
+clinical decision support tool, and it has not been validated for clinical
+use.
+
+
+7. TERMINATION
+
+This License terminates automatically if You breach any of its terms. Your
+rights are reinstated if You cure the breach within 30 days after You
+become aware of it. Termination of Your rights does not terminate the
+licenses of other recipients who received the Software from You under this
+License.
+
+
+8. GENERAL
+
+If any provision of this License is held unenforceable, the remaining
+provisions stay in effect. A failure to enforce a provision is not a waiver
+of it. This License is the complete statement of the terms on which the
+Licensors make the Software available to You as a licensee.
