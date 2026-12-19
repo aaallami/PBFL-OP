@@ -191,6 +191,4 @@ PBFL-OP is released under the PBFL-OP Non-Commercial Software License, version 1
 
 Because commercial use is restricted, this is a source-available license and not an OSI-approved open-source license.
 
-**Disclosure.** KDcare ABA Services is the company of co-author Faisal Alsaedi and plans to use the software commercially. This relationship is declared in the paper's Conflict of Interest statement.
-
 > ⚠️ This is a research prototype. It is not FDA-cleared, and you should not use it for clinical decisions without independent validation and regulatory approval.
